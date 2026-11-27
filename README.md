@@ -25,6 +25,12 @@ The simulated company consists of three departments: **Administration**, **Finan
 | Finance | 20 | 192.168.20.0/24 | 192.168.20.1 | Fa0/3, Fa0/4 |
 | IT | 30 | 192.168.30.0/24 | 192.168.30.1 | Fa0/5, Fa0/6 |
 
+## Network Topology
+
+The following diagram shows the completed enterprise network topology designed and implemented in Cisco Packet Tracer.
+
+![Small Enterprise Network Topology](images/Topology%202.png)
+
 *Note: Inter-VLAN routing is handled via sub-interfaces on the Cisco 2911 Router (GigabitEthernet 0/0).*
 
 ## 🔒 Security Implementation (ACL)
@@ -53,3 +59,20 @@ Admin PC is blocked from pinging Finance, while IT retains access.
 *   `Small Enterprise Network Design & Security.pkt` - The full Cisco Packet Tracer file.
 *   `config/` - Text files containing the exact router and switch configurations, plus a command cheatsheet.
 *   `images/` - Screenshots of the topology, configurations, and testing.
+
+## Project Evidence
+
+### VLAN Configuration
+![VLAN Configuration](images/VLAN%20brief.png)
+
+### Trunk Configuration
+![Trunk Configuration](images/Trunk.png)
+
+### DHCP Configuration
+![DHCP Configuration](images/dhcp.png)
+
+### Inter-VLAN Connectivity
+![Successful IT Network Ping](images/ping_it.png)
+
+### Access Control List Testing
+![ACL Blocking Test](images/acl_block.png)
